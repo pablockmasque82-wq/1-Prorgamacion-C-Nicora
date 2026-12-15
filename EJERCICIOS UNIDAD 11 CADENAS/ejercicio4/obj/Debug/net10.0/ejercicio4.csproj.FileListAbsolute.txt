@@ -1,0 +1,14 @@
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\bin\Debug\net10.0\ejercicio4.exe
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\bin\Debug\net10.0\ejercicio4.deps.json
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\bin\Debug\net10.0\ejercicio4.runtimeconfig.json
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\bin\Debug\net10.0\ejercicio4.dll
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\bin\Debug\net10.0\ejercicio4.pdb
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ejercicio4.GeneratedMSBuildEditorConfig.editorconfig
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ejercicio4.AssemblyInfoInputs.cache
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ejercicio4.AssemblyInfo.cs
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ejercicio4.csproj.CoreCompileInputs.cache
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ejercicio4.dll
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\refint\ejercicio4.dll
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ejercicio4.pdb
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ejercicio4.genruntimeconfig.cache
+E:\1ºDAM\PROGRAMACIÓN\proyectos\U11\EJERCICIOS\1_ejercicios_cadenas_recurso\ejercicio4\obj\Debug\net10.0\ref\ejercicio4.dll
